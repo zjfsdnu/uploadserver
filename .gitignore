@@ -1,0 +1,55 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage.out
+
+# Dependency directories
+vendor/
+
+# Workspace directory / Build artifacts
+/build/
+/bin/
+
+# Environment variables
+.env
+.env.*
+
+# Application Logs
+*.log
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+vue-vben-admin-main.zip
+
+# Frontend/Web Directories
+node_modules/
+dist/
+.pnpm-store/
+.npm/
+
+tmp/
+
+uploads/
+uploadserver

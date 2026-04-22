@@ -1,0 +1,7 @@
+{
+  "listen_addr": ":8081",
+  "upload_dir": "./uploads",
+  "temp_dir": "./uploads/.tmp",
+  "max_chunk_size": 4194304,
+  "max_file_size": 10737418240
+}
